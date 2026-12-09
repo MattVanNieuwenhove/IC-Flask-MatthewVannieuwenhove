@@ -1,9 +1,11 @@
 from flask import Flask, request, render_template
 import sqlite3
 import hashlib
+import os
 
 app = Flask(__name__)
-DB_NAME = "/home/cisco/Flask_login/Flask_login/user.db"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DB_NAME = os.path.join(BASE_DIR, "user.db")
 
 # --------------------------------------------------
 # HTML PAGES IN TEMPLATES FOLDER
