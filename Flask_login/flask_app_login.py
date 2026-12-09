@@ -3,7 +3,7 @@ import sqlite3
 import hashlib
 
 app = Flask(__name__)
-DB_NAME = "/home/cisco/flask_venv/Flask_apps/user.db"
+DB_NAME = "/home/cisco/Flask_login/Flask_login/user.db"
 
 # --------------------------------------------------
 # HTML PAGES IN TEMPLATES FOLDER
